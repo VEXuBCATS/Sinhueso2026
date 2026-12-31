@@ -20,20 +20,21 @@ pros::adi::Pneumatics claw('A', false, false);
 // ----------------------------------------------------------------------------
 //  Motores
 // ----------------------------------------------------------------------------
-pros::MotorGroup leftMotors({-11, -12, 19}, pros::v5::MotorGears::blue);
-pros::MotorGroup rightMotors({1, 2, -9}, pros::v5::MotorGears::blue);
-pros::MotorGroup elevator({-15, -8}, pros::v5::MotorGears::green);
-pros::Motor toggle(17, pros::v5::MotorGears::red);
-pros::MotorGroup intake({-3, -4}, pros::v5::MotorGears::green);
-pros::Motor wrist(16, pros::v5::MotorGears::green);
+pros::MotorGroup leftMotors({-6, -7}, pros::v5::MotorGears::blue);
+pros::MotorGroup rightMotors({8, 9}, pros::v5::MotorGears::blue);
+pros::MotorGroup elevator({-20, -20}, pros::v5::MotorGears::green);
+pros::Motor toggle(20, pros::v5::MotorGears::red);
+pros::Motor intake(2, pros::v5::MotorGears::blue);
+pros::Motor intakeConveyor(3, pros::v5::MotorGears::blue);
+pros::Motor wrist(20, pros::v5::MotorGears::green);
 
 // ----------------------------------------------------------------------------
 //  Sensores
 // ----------------------------------------------------------------------------
-pros::Imu imu(10);
-pros::Optical colorSensor(13);
-pros::Rotation horizontalEncoder(18);
-pros::Rotation verticalEncoder(-4);
+pros::Imu imu(20);
+pros::Optical colorSensor(20);
+pros::Rotation horizontalEncoder(4);
+pros::Rotation verticalEncoder(-5);
 
 // ----------------------------------------------------------------------------
 //  LemLib: chasis y odometría

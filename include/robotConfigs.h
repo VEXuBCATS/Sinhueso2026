@@ -19,7 +19,8 @@ extern pros::MotorGroup leftMotors;
 extern pros::MotorGroup rightMotors;
 extern pros::MotorGroup elevator;
 extern pros::Motor toggle;
-extern pros::MotorGroup intake;
+extern pros::Motor intake;
+extern pros::Motor intakeConveyor;
 extern pros::Motor wrist;
 
 // Sensores

@@ -1,7 +1,7 @@
 {
   "py/object": "pros.conductor.project.Project",
   "py/state": {
-    "project_name": "Rocky",
+    "project_name": "Grace",
     "target": "v5",
     "templates": {
       "LemLib": {
@@ -636,8 +636,8 @@
     },
     "upload_options": {
       "after": "screen",
-      "description": "BCATS - robot 1",
-      "icon": "alien",
+      "description": "BCATS - robot 2",
+      "icon": "planet",
       "slot": 1
     },
     "use_early_access": false
